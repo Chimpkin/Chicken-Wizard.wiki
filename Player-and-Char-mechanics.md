@@ -1,4 +1,4 @@
-# _**Movement**_
+# Movement
 
 _**A and S**_
 
@@ -13,3 +13,25 @@ _**Left Mouse Click**_
 Aim egg with the mouse and click to fire (there will be a visual indicator of the trajectory of the egg) you will teleport to where ever the egg lands.
 
 _**You Can preform all of these actions whist jumping and moving**_
+
+# Enemies and Traps
+
+_**Fox**_
+
+Walks back and forth on the ground between to set points, When the chicken is in line of sight if the fox its movement speed is increased
+
+_**Snake**_ 
+
+Sits in one spot shooting venom in a straight line when the chicken is within its radius
+
+**_Eagle_** 
+
+Every few second an eagle will spawn off screen making a loud audio que, When its spawns it flies in a straight line toward the last location it saw the chicken
+
+**_Spike_**
+
+Kills player on contact
+
+**_Electro ball_**
+
+similar to a spike kill player on contact but the ball moves around in the air based on a set path.
