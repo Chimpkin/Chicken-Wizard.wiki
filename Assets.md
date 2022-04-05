@@ -7,6 +7,7 @@
 * Background
 * animated characters  
 * Sound effects
+* Logo
 
 # Pause Menu
 
@@ -26,3 +27,10 @@
 * Background
 * Food
 * Electro ball
+
+# UI
+
+* Energy bar 
+* Timer
+* Food Counter
+* Chicken icon
