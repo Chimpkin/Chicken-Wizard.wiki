@@ -6,6 +6,9 @@
 ## Concept Art
 ![thumbnails](https://user-images.githubusercontent.com/101618686/166406287-cab2e19a-0240-40c7-8227-bf7020f77a88.jpg)
 ![Background thumbnails](https://user-images.githubusercontent.com/101618686/166406855-35170be2-1c3f-45ad-b0ec-dede6624b7ef.jpg)
+![B_hardbrush](https://user-images.githubusercontent.com/101618686/166407512-af8d8d5d-3841-4cc3-9f08-9f2c03bc690f.jpg)
+![B_watercolour_2](https://user-images.githubusercontent.com/101618686/166407530-b93291bb-d5fa-456a-859f-176ae16528e6.jpg)
+![B_oilbrush](https://user-images.githubusercontent.com/101618686/166407549-c1d8bf84-f51b-4a8d-9db0-e65969d21df1.jpg)
 
 ## Platform
 ![Platform](https://user-images.githubusercontent.com/101618686/166406290-2434df5b-1d85-402e-b7e9-0784fcb0775e.jpg)
