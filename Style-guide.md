@@ -9,6 +9,7 @@
 
 ## Platform
 ![Platform](https://user-images.githubusercontent.com/101618686/166406290-2434df5b-1d85-402e-b7e9-0784fcb0775e.jpg)
+![Traps](https://user-images.githubusercontent.com/101618686/166407346-e5560d9b-56cb-4fec-a020-0ebc455a05b0.jpg)
 ![Farm_platform_png](https://user-images.githubusercontent.com/101618686/166406456-cd589c14-b5fb-4362-9070-2769b9d2dff6.png)
 
 # Characters
@@ -19,6 +20,9 @@
 ## Animation
 ![Ch_animationGIF](https://user-images.githubusercontent.com/101618686/166406599-2edaa1f5-6dce-418a-a568-50c742f4886b.gif)
 
+## Concept Art
+![C_thumbnails](https://user-images.githubusercontent.com/101618686/166407305-1fb895e2-f14e-449e-8693-1034adc0d9f6.jpg)
+![C_thumbnails2](https://user-images.githubusercontent.com/101618686/166407308-d68c3049-a1b8-4fa5-abbb-539655ff34f9.jpg)
 
 ## Moodboards
 ![D_moodboard](https://user-images.githubusercontent.com/101618686/166406133-151b25dd-d6cd-40a2-a89c-a62ac84292a2.jpg)
