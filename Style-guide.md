@@ -15,7 +15,6 @@
 # Characters
 
 ![Ch_original](https://user-images.githubusercontent.com/101618686/166406692-2a2f88e3-eb4b-4938-884b-66f4c20cd211.png)
-![image](https://user-images.githubusercontent.com/101618897/162187418-e6904d0b-df7f-4c20-a589-47a06d9c866a.png)
 ![image](https://user-images.githubusercontent.com/101618897/162187462-64f8f1f4-8bf7-4b16-801e-90ae2f9de7a3.png)
 
 ## Animation
