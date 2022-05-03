@@ -1,11 +1,12 @@
 # Backgrounds
+![Farm](https://user-images.githubusercontent.com/101618686/166406378-faa32cf6-cc73-4027-b95a-46026591b9f2.jpg)
+![final_forest](https://user-images.githubusercontent.com/101618686/166406387-766b0446-dc55-4b5e-bc67-480a7c5eecb3.jpg)
+![Final_desert](https://user-images.githubusercontent.com/101618686/166406397-db341bd5-e75d-4fd8-bfe1-4c8458cb59ea.jpg)
+
 ## Concept Art
 ![D_moodboard](https://user-images.githubusercontent.com/101618686/166406133-151b25dd-d6cd-40a2-a89c-a62ac84292a2.jpg)
 ![image](https://user-images.githubusercontent.com/101618897/162186821-8239a811-56b5-4976-ba74-9391b4ce6adf.png)
 ![thumbnails](https://user-images.githubusercontent.com/101618686/166406287-cab2e19a-0240-40c7-8227-bf7020f77a88.jpg)
-![Farm](https://user-images.githubusercontent.com/101618686/166406378-faa32cf6-cc73-4027-b95a-46026591b9f2.jpg)
-![final_forest](https://user-images.githubusercontent.com/101618686/166406387-766b0446-dc55-4b5e-bc67-480a7c5eecb3.jpg)
-![Final_desert](https://user-images.githubusercontent.com/101618686/166406397-db341bd5-e75d-4fd8-bfe1-4c8458cb59ea.jpg)
 
 ## Platform
 ![Platform](https://user-images.githubusercontent.com/101618686/166406290-2434df5b-1d85-402e-b7e9-0784fcb0775e.jpg)
