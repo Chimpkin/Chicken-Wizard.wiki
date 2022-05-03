@@ -17,7 +17,8 @@
 ![image](https://user-images.githubusercontent.com/101618897/162187418-e6904d0b-df7f-4c20-a589-47a06d9c866a.png)
 ![image](https://user-images.githubusercontent.com/101618897/162187462-64f8f1f4-8bf7-4b16-801e-90ae2f9de7a3.png)
 
-
+## Animation
+![Ch_animationGIF](https://user-images.githubusercontent.com/101618686/166406599-2edaa1f5-6dce-418a-a568-50c742f4886b.gif)
 
 
 
