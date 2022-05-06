@@ -15,8 +15,13 @@
 ![Traps](https://user-images.githubusercontent.com/101618686/166407346-e5560d9b-56cb-4fec-a020-0ebc455a05b0.jpg)
 ![Farm_platform_png](https://user-images.githubusercontent.com/101618686/166406456-cd589c14-b5fb-4362-9070-2769b9d2dff6.png)
 
-# Characters
+## Egg
+![eggs](https://user-images.githubusercontent.com/101618686/167208907-8b61a39d-9dcf-4535-ac4d-804665deec35.jpg)
 
+## Pause Menu
+![Pause_menu_variation](https://user-images.githubusercontent.com/101618686/167208928-b5a69bec-99ac-4739-9e0b-2a974465428f.jpg)
+
+# Characters
 ![Ch_original](https://user-images.githubusercontent.com/101618686/166406692-2a2f88e3-eb4b-4938-884b-66f4c20cd211.png)
 ![image](https://user-images.githubusercontent.com/101618897/162187462-64f8f1f4-8bf7-4b16-801e-90ae2f9de7a3.png)
 
