@@ -1,2 +1,2 @@
-Welcome to the Chicken-Wizard wiki!
+Welcome to the Hangry Chicken wiki!
 Please enjoy your stay
