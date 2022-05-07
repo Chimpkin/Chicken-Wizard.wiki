@@ -14,6 +14,8 @@
 ![Platform](https://user-images.githubusercontent.com/101618686/166406290-2434df5b-1d85-402e-b7e9-0784fcb0775e.jpg)
 ![Traps](https://user-images.githubusercontent.com/101618686/166407346-e5560d9b-56cb-4fec-a020-0ebc455a05b0.jpg)
 ![Farm_platform_png](https://user-images.githubusercontent.com/101618686/166406456-cd589c14-b5fb-4362-9070-2769b9d2dff6.png)
+![forest_platform](https://user-images.githubusercontent.com/101618686/167273663-d7a63356-3a19-40f4-bd51-e47eeb6604bb.png)
+![desert_platform](https://user-images.githubusercontent.com/101618686/167273670-299b35be-e025-4ed5-9d5b-fa5fa42e7922.png)
 
 ## Egg
 ![eggs](https://user-images.githubusercontent.com/101618686/167208907-8b61a39d-9dcf-4535-ac4d-804665deec35.jpg)
