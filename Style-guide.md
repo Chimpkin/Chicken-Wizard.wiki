@@ -1,4 +1,6 @@
 # Backgrounds
+All backgrounds are produced in 3000x1440, 300dpi. An infinite side scroll is available except for the farm background. 
+ 
 ![Farm](https://user-images.githubusercontent.com/101618686/166406378-faa32cf6-cc73-4027-b95a-46026591b9f2.jpg)
 ![final_forest](https://user-images.githubusercontent.com/101618686/166406387-766b0446-dc55-4b5e-bc67-480a7c5eecb3.jpg)
 ![Final_desert](https://user-images.githubusercontent.com/101618686/166406397-db341bd5-e75d-4fd8-bfe1-4c8458cb59ea.jpg)
