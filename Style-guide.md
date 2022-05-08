@@ -1,3 +1,18 @@
+# Characters
+![Ch_original](https://user-images.githubusercontent.com/101618686/166406692-2a2f88e3-eb4b-4938-884b-66f4c20cd211.png)
+![image](https://user-images.githubusercontent.com/101618897/162187462-64f8f1f4-8bf7-4b16-801e-90ae2f9de7a3.png)
+
+## Animation
+![Ch_animationGIF](https://user-images.githubusercontent.com/101618686/166406599-2edaa1f5-6dce-418a-a568-50c742f4886b.gif)
+
+## Concept Art
+![C_thumbnails](https://user-images.githubusercontent.com/101618686/166407305-1fb895e2-f14e-449e-8693-1034adc0d9f6.jpg)
+![C_thumbnails2](https://user-images.githubusercontent.com/101618686/166407308-d68c3049-a1b8-4fa5-abbb-539655ff34f9.jpg)
+
+## Moodboards
+![D_moodboard](https://user-images.githubusercontent.com/101618686/166406133-151b25dd-d6cd-40a2-a89c-a62ac84292a2.jpg)
+![image](https://user-images.githubusercontent.com/101618897/162186821-8239a811-56b5-4976-ba74-9391b4ce6adf.png)
+
 # Backgrounds
 All backgrounds are produced in 3000x1440, 300dpi. An infinite side scroll is available except for the farm background. 
  
@@ -25,18 +40,3 @@ All backgrounds are produced in 3000x1440, 300dpi. An infinite side scroll is av
 
 ## Pause Menu
 ![Pause_menu_variation](https://user-images.githubusercontent.com/101618686/167208928-b5a69bec-99ac-4739-9e0b-2a974465428f.jpg)
-
-# Characters
-![Ch_original](https://user-images.githubusercontent.com/101618686/166406692-2a2f88e3-eb4b-4938-884b-66f4c20cd211.png)
-![image](https://user-images.githubusercontent.com/101618897/162187462-64f8f1f4-8bf7-4b16-801e-90ae2f9de7a3.png)
-
-## Animation
-![Ch_animationGIF](https://user-images.githubusercontent.com/101618686/166406599-2edaa1f5-6dce-418a-a568-50c742f4886b.gif)
-
-## Concept Art
-![C_thumbnails](https://user-images.githubusercontent.com/101618686/166407305-1fb895e2-f14e-449e-8693-1034adc0d9f6.jpg)
-![C_thumbnails2](https://user-images.githubusercontent.com/101618686/166407308-d68c3049-a1b8-4fa5-abbb-539655ff34f9.jpg)
-
-## Moodboards
-![D_moodboard](https://user-images.githubusercontent.com/101618686/166406133-151b25dd-d6cd-40a2-a89c-a62ac84292a2.jpg)
-![image](https://user-images.githubusercontent.com/101618897/162186821-8239a811-56b5-4976-ba74-9391b4ce6adf.png)
