@@ -17,5 +17,9 @@ Variable names should be written in Camel casing.
 * additionalJumps
 * canShoot
 
-
-
+***
+### Layout
+* Statements and declarations should take up only one line.
+* All functions and methods should have at least one empty line separating then
+* The start and end parentheses of a function or method should take up their own line.
+* Long lines of code should be separated into two or more lines.
