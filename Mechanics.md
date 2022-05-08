@@ -1,6 +1,6 @@
 # Movement Mechanics
 
-_**A and S**_
+_**A and D**_
 
 Move left and right at a set speed, you do not speed up or get slower based on how long you hold it down.
 
@@ -18,7 +18,7 @@ _**You Can preform all of these actions whist jumping and moving**_
 
 _**Fox**_
 
-Walks back and forth on the ground between to set points, When the chicken is in line of sight if the fox its movement speed is increased
+Walks back and forth on the ground between to set points, When the chicken is in line of sight of the fox its movement speed is increased
 
 _**Snake**_ 
 
@@ -52,5 +52,5 @@ There are small gaps in the level that require you to shoot your egg though to c
 
 **_Moving platforms_**
 
-Platforms moving left right up and down to add another layer of difficulty in the later stages
+Platforms moving left right, up and down to add another layer of difficulty in the later stages
 
