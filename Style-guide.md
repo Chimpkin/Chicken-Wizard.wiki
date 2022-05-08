@@ -9,6 +9,9 @@
 ![C_thumbnails](https://user-images.githubusercontent.com/101618686/166407305-1fb895e2-f14e-449e-8693-1034adc0d9f6.jpg)
 ![C_thumbnails2](https://user-images.githubusercontent.com/101618686/166407308-d68c3049-a1b8-4fa5-abbb-539655ff34f9.jpg)
 
+# Background Aesthetics
+Backgrounds are related to the story of Hangry Chicken that are showing the journey of the Playable Character 'Nugget'. Its set art style is a fairy tale book concept to match the minimal and cute character design, and a watercolor brush is mainly used to emphasize this. Different main colours are used for each background and smooth colors were used to make the playable character recognisable and stand out. Black outlining is applied to platforms to distinguish them from the background and the foreground. 
+
 ## Moodboards
 ![D_moodboard](https://user-images.githubusercontent.com/101618686/166406133-151b25dd-d6cd-40a2-a89c-a62ac84292a2.jpg)
 ![image](https://user-images.githubusercontent.com/101618897/162186821-8239a811-56b5-4976-ba74-9391b4ce6adf.png)
