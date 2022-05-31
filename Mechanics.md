@@ -22,7 +22,7 @@ Walks back and forth on the ground between to set points, When the chicken is in
 
 _**Snake**_ 
 
-Sits in one spot shooting venom in a straight line when the chicken is within its radius
+Sits in one spot shooting venom towards the chicken when the chicken is within its radius
 
 **_Eagle_** 
 
