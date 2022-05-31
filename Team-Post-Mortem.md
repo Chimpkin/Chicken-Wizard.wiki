@@ -1,8 +1,8 @@
 ## What went well? 
 
-* The implementation of our art and assets 
 * In class communication  
-* The level design
+* The level design went well - They were clear on where you had to go and what you had to do, and were sufficiently difficult.
+* The levels had a consistent art style through the different terrains.
 * kept on schedule - handed things in on time
 * Our stand ups meeting went well
 
@@ -12,6 +12,7 @@
 * Our team struggled with GitHub and the art repo throughout the semester.  
 * Some of the levels were too hard during testing
 * Dedication to roles
+* Our testing methods weren't very consistent. eg: notes and instructions given. 
 
 ## What would you do differently?
 
