@@ -5,7 +5,7 @@
 * The levels had a consistent art style through the different terrains.
 * kept on schedule - handed things in on time
 * Our stand ups meetings went well
-* 
+* Clear goals
 
 ## What didn't go so well?
 
@@ -15,6 +15,7 @@
 * Dedication to roles
 * Our testing methods weren't very consistent. eg: notes and instructions given. 
 * Based on testing methods - Limited critical feedback to improve overall game
+* Cooperation / communication between tech roles and art roles
 
 ## What would you do differently?
 
@@ -24,4 +25,5 @@
 * Schedule online meetings more regularly at a set day / time that everyone is available 
 * Ensure all members are up to date with set tasks / goals via communication
 * Ensure all members have easy access to the project
+* Need to update processes regularly 
 
